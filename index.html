@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💖 Ayesha Ke Liye! 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen" class="loading-screen">
+  <div class="loading-content">
+    <h1 class="loading-title">HELLO AYESHA</h1>
+    <p class="loading-prompt">Tap to enter</p>
+  </div>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="ay.mp3" type="audio/mpeg">
+</audio>
+
+<!-- NAV DOTS -->
+<nav class="nav-dots" aria-label="Page navigation">
+  <div class="dot active" onclick="goPage(0)" title="Page 1"></div>
+  <div class="dot" onclick="goPage(1)" title="Page 2"></div>
+  <div class="dot" onclick="goPage(2)" title="Page 3"></div>
+  <div class="dot" onclick="goPage(3)" title="Page 4"></div>
+</nav>
+<div class="pg-count" id="pgNum">1 / 4</div>
+
+<!-- ════════════════════ PAGE 1 – SAB BADHIYA ════════════════════ -->
+<section class="page" id="p1">
+  <div class="content">
+    <!-- BIG HAPPY FACE SVG -->
+    <svg width="180" height="185" viewBox="0 0 180 185" xmlns="http://www.w3.org/2000/svg"
+         style="margin-bottom:.9rem; filter: drop-shadow(0 0 22px #ff2d78);"
+         role="img" aria-label="Happy smiley face with party hat">
+      <!-- hat -->
+      <polygon points="90,4 56,68 124,68" fill="#ff2d78" opacity=".95"/>
+      <rect x="52" y="64" width="76" height="9" fill="#9b5de5" rx="3"/>
+      <circle cx="90" cy="4"  r="6" fill="#ffe234"/>
+      <circle cx="74" cy="42" r="4" fill="#ffe234" opacity=".9"/>
+      <circle cx="104" cy="28" r="3.5" fill="#00c9a7" opacity=".9"/>
+      <!-- face -->
+      <circle cx="90" cy="118" r="70" fill="#ffe234" stroke="#ffb700" stroke-width="3">
+        <animateTransform attributeName="transform" type="scale"
+          values="1;1.042;1" dur="2.1s" repeatCount="indefinite" additive="sum"/>
+      </circle>
+      <!-- blush -->
+      <ellipse cx="53"  cy="135" rx="15" ry="10" fill="#ff6b9d" opacity=".5"/>
+      <ellipse cx="127" cy="135" rx="15" ry="10" fill="#ff6b9d" opacity=".5"/>
+      <!-- eyes -->
+      <circle cx="68"  cy="108" r="13" fill="#fff"/>
+      <circle cx="112" cy="108" r="13" fill="#fff"/>
+      <circle cx="71"  cy="108" r="8"  fill="#1a0040">
+        <animate attributeName="cy" values="108;110;108" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="115" cy="108" r="8" fill="#1a0040">
+        <animate attributeName="cy" values="108;110;108" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="74"  cy="104" r="3.5" fill="#fff"/>
+      <circle cx="118" cy="104" r="3.5" fill="#fff"/>
+      <!-- smile -->
+      <path d="M 58 134 Q 90 168 122 134" stroke="#1a0040" stroke-width="5"
+            fill="none" stroke-linecap="round"/>
+    </svg>
+
+    <div class="p1-title">SAB BADHIYA!</div>
+    <div class="p1-sub">Ayesha, yeh page sirf tere liye bana hai! 💖</div>
+    <div class="p1-cap">...kyunki tu poochhe toh bolta hoon "sab badhiya" 😂</div>
+  </div>
+  <div class="sc-hint" onclick="goPage(1)">👇</div>
+</section>
+
+<!-- ════════════════════ PAGE 2 – SCHOOL LIFE ════════════════════ -->
+<section class="page" id="p2">
+  <div class="content">
+    <!-- SCENE: Sleeping Student + Angry Teacher -->
+    <div style="display:flex;align-items:flex-end;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:.9rem;">
+
+      <!-- SLEEPING STUDENT -->
+      <svg width="200" height="195" viewBox="0 0 200 195" xmlns="http://www.w3.org/2000/svg"
+           role="img" aria-label="Student sleeping at desk">
+        <!-- desk legs -->
+        <rect x="30" y="158" width="12" height="37" fill="#a0522d" rx="3"/>
+        <rect x="158" y="158" width="12" height="37" fill="#a0522d" rx="3"/>
+        <!-- desk surface -->
+        <rect x="18" y="144" width="164" height="14" fill="#c68642" rx="4"/>
+        <!-- book on desk (wobbling) -->
+        <g class="bwob">
+          <rect x="48" y="122" width="104" height="25" fill="#4a90d9" rx="4"/>
+          <line x1="100" y1="122" x2="100" y2="147" stroke="#2c5f9c" stroke-width="2"/>
+          <rect x="56" y="126" width="36" height="3" rx="1" fill="#2c5f9c" opacity=".5"/>
+          <rect x="56" y="132" width="28" height="3" rx="1" fill="#2c5f9c" opacity=".4"/>
+        </g>
+        <!-- body on desk -->
+        <ellipse cx="100" cy="116" rx="38" ry="24" fill="#9b5de5"/>
+        <!-- arms -->
+        <path d="M 68 122 Q 52 142 38 147" stroke="#f4a261" stroke-width="13"
+              fill="none" stroke-linecap="round"/>
+        <path d="M 132 122 Q 148 142 162 147" stroke="#f4a261" stroke-width="13"
+              fill="none" stroke-linecap="round"/>
+        <!-- hair -->
+        <ellipse cx="100" cy="106" rx="33" ry="17" fill="#1a0040"/>
+        <path d="M 69 108 Q 66 88 72 76" stroke="#1a0040" stroke-width="9"
+              fill="none" stroke-linecap="round"/>
+        <path d="M 131 108 Q 134 88 128 76" stroke="#1a0040" stroke-width="9"
+              fill="none" stroke-linecap="round"/>
+        <!-- sleeping eyes (lines) -->
+        <path d="M 86 113 Q 91 108 96 113" stroke="#ff6b6b" stroke-width="3"
+              fill="none" stroke-linecap="round"/>
+        <path d="M 104 113 Q 109 108 114 113" stroke="#ff6b6b" stroke-width="3"
+              fill="none" stroke-linecap="round"/>
+        <!-- open snoring mouth -->
+        <ellipse cx="100" cy="124" rx="8" ry="5" fill="#fff" opacity=".85"/>
+        <!-- drool drop -->
+        <ellipse cx="108" cy="128" rx="4" ry="3" fill="#87ceeb" opacity=".6">
+          <animate attributeName="ry" values="3;5;3" dur="1.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- ZZZ -->
+        <text x="125" y="100" font-family="Bangers,cursive" font-size="17"
+              fill="#4a00e0" class="z1">Z</text>
+        <text x="142" y="80" font-family="Bangers,cursive" font-size="22"
+              fill="#4a00e0" class="z2">Z</text>
+        <text x="161" y="56" font-family="Bangers,cursive" font-size="30"
+              fill="#4a00e0" class="z3">Z</text>
+      </svg>
+
+      <!-- ANGRY TEACHER -->
+      <svg width="155" height="200" viewBox="0 0 155 200" xmlns="http://www.w3.org/2000/svg"
+           role="img" aria-label="Angry teacher waving ruler">
+        <!-- legs -->
+        <rect x="46" y="158" width="22" height="38" fill="#0d1b4b" rx="4"/>
+        <rect x="82" y="158" width="22" height="38" fill="#0d1b4b" rx="4"/>
+        <!-- shoes -->
+        <ellipse cx="57"  cy="196" rx="17" ry="6" fill="#111"/>
+        <ellipse cx="93"  cy="196" rx="17" ry="6" fill="#111"/>
+        <!-- body -->
+        <rect x="40" y="88" width="75" height="72" fill="#1a5fa8" rx="10"/>
+        <!-- tie -->
+        <polygon points="77,88 69,94 77,142 85,94" fill="#ff2d78"/>
+        <!-- head -->
+        <circle cx="77" cy="61" r="36" fill="#f4a261"/>
+        <!-- hair (bald top + sides) -->
+        <ellipse cx="77" cy="33" rx="33" ry="16" fill="#1a0040"/>
+        <rect x="44" y="37" width="66" height="14" fill="#1a0040"/>
+        <!-- angry eyebrows -->
+        <path d="M 60 50 Q 68 44 76 50" stroke="#1a0040" stroke-width="4.5"
+              fill="none" stroke-linecap="round"/>
+        <path d="M 78 50 Q 86 44 94 50" stroke="#1a0040" stroke-width="4.5"
+              fill="none" stroke-linecap="round"/>
+        <!-- eyes (red angry) -->
+        <circle cx="68" cy="60" r="8" fill="#fff"/>
+        <circle cx="86" cy="60" r="8" fill="#fff"/>
+        <circle cx="70" cy="60" r="5" fill="#c0392b">
+          <animate attributeName="r" values="5;6;5" dur=".4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="88" cy="60" r="5" fill="#c0392b">
+          <animate attributeName="r" values="5;6;5" dur=".4s" repeatCount="indefinite"/>
+        </circle>
+        <!-- mustache -->
+        <path d="M 65 75 Q 77 82 89 75" stroke="#1a0040" stroke-width="4.5"
+              fill="none" stroke-linecap="round"/>
+        <!-- stress sweat drop -->
+        <ellipse cx="58" cy="44" rx="4" ry="6" fill="#4fc3f7" opacity=".75">
+          <animate attributeName="cy" values="44;49;44" dur="1.1s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- arm with ruler (waving) -->
+        <g class="arm-w">
+          <path d="M 113 102 Q 132 82 146 66" stroke="#f4a261" stroke-width="13"
+                fill="none" stroke-linecap="round"/>
+          <!-- ruler -->
+          <rect x="138" y="39" width="11" height="42" fill="#ffe234" rx="2"
+                transform="rotate(28 143 60)"/>
+          <line x1="138" y1="47" x2="149" y2="47" stroke="#c0a000" stroke-width="1"
+                transform="rotate(28 143 60)"/>
+          <line x1="138" y1="53" x2="149" y2="53" stroke="#c0a000" stroke-width="1"
+                transform="rotate(28 143 60)"/>
+          <line x1="138" y1="59" x2="149" y2="59" stroke="#c0a000" stroke-width="1"
+                transform="rotate(28 143 60)"/>
+        </g>
+        <!-- anger marks -->
+        <text x="100" y="40" font-family="Bangers,cursive" font-size="20" fill="#ff2d78">
+          !!
+          <animate attributeName="opacity" values="1;0;1" dur=".45s" repeatCount="indefinite"/>
+        </text>
+      </svg>
+    </div>
+
+    <div class="p2-title">SCHOOL LIFE 😴</div>
+    <div class="p2-sub">Homework submit karne ka masterplan:</div>
+    <ul class="fun-li">
+      <li>✅ Aaj nahi, kal karungi – <em>pukka</em></li>
+      <li>✅ Kal bhi nahi ki... achha tha plan toh!</li>
+      <li>✅ Doston se copy kiya (love you guys 🥲)</li>
+      <li>✅ Teacher ne pakad liya 💀</li>
+      <li>✅ "Miss, actually mera print nahi nikla" 😇</li>
+      <li>✅ Phir bhi bol diya — <strong>SAB BADHIYA!</strong> 😎</li>
+    </ul>
+  </div>
+  <div class="sc-hint" onclick="goPage(2)">👇</div>
+</section>
+
+<!-- ════════════════════ PAGE 3 – BEST DOST CLUB ════════════════════ -->
+<section class="page" id="p3">
+  <div class="content">
+    <!-- TWO FRIENDS SVG -->
+    <svg width="290" height="165" viewBox="0 0 290 165" xmlns="http://www.w3.org/2000/svg"
+         style="margin-bottom:.7rem;"
+         role="img" aria-label="Two best friends standing together">
+
+      <!-- Friend LEFT (You) -->
+      <g class="bop-l">
+        <!-- body -->
+        <rect x="12" y="88" width="62" height="65" fill="#ff2d78" rx="10"/>
+        <!-- pocket star detail -->
+        <rect x="20" y="96" width="18" height="18" fill="rgba(255,255,255,.2)" rx="4"/>
+        <text x="24" y="110" font-size="12" fill="#ffe234">★</text>
+        <!-- head -->
+        <circle cx="43" cy="66" r="30" fill="#f4a261"/>
+        <!-- hair -->
+        <ellipse cx="43" cy="44" rx="27" ry="14" fill="#1a0040"/>
+        <!-- eyes happy -->
+        <circle cx="36" cy="65" r="6" fill="#fff"/>
+        <circle cx="50" cy="65" r="6" fill="#fff"/>
+        <circle cx="37" cy="65" r="3.5" fill="#1a0040"/>
+        <circle cx="51" cy="65" r="3.5" fill="#1a0040"/>
+        <!-- smile -->
+        <path d="M 32 77 Q 43 88 54 77" stroke="#1a0040" stroke-width="3"
+              fill="none" stroke-linecap="round"/>
+        <!-- arm pointing to Ayesha -->
+        <path d="M 74 105 Q 98 97 115 102" stroke="#f4a261" stroke-width="11"
+              fill="none" stroke-linecap="round"/>
+        <!-- legs -->
+        <rect x="20" y="148" width="19" height="18" fill="#1a0040" rx="4"/>
+        <rect x="48" y="148" width="19" height="18" fill="#1a0040" rx="4"/>
+        <!-- shoes -->
+        <ellipse cx="29"  cy="165" rx="14" ry="5.5" fill="#111"/>
+        <ellipse cx="57"  cy="165" rx="14" ry="5.5" fill="#111"/>
+      </g>
+
+      <!-- Middle text BFFs -->
+      <text x="145" y="115" text-anchor="middle" font-family="Bangers,cursive"
+            font-size="20" fill="rgba(255,255,255,.9)">💖 BFFs! 💖</text>
+
+      <!-- Friend RIGHT (Ayesha) -->
+      <g class="bop-r">
+        <!-- body -->
+        <rect x="216" y="88" width="62" height="65" fill="#9b5de5" rx="10"/>
+        <text x="228" y="118" font-size="16" fill="#ffe234">⭐</text>
+        <text x="246" y="134" font-size="12" fill="#ffe234">⭐</text>
+        <!-- head -->
+        <circle cx="247" cy="66" r="30" fill="#f4a261"/>
+        <!-- longer hair (Ayesha) -->
+        <ellipse cx="247" cy="44" rx="27" ry="14" fill="#1a0040"/>
+        <path d="M 220 56 Q 214 94 217 128" stroke="#1a0040" stroke-width="11"
+              fill="none" stroke-linecap="round"/>
+        <path d="M 274 56 Q 280 94 277 128" stroke="#1a0040" stroke-width="11"
+              fill="none" stroke-linecap="round"/>
+        <!-- eyes (crescent happy) -->
+        <path d="M 237 63 Q 241 57 245 63" stroke="#1a0040" stroke-width="3.5"
+              fill="none" stroke-linecap="round"/>
+        <path d="M 249 63 Q 253 57 257 63" stroke="#1a0040" stroke-width="3.5"
+              fill="none" stroke-linecap="round"/>
+        <!-- big smile -->
+        <path d="M 234 77 Q 247 93 260 77" stroke="#1a0040" stroke-width="3.5"
+              fill="none" stroke-linecap="round"/>
+        <!-- name tag -->
+        <rect x="220" y="96" width="46" height="14" fill="rgba(255,255,255,.25)" rx="3"/>
+        <text x="243" y="107" text-anchor="middle" font-family="Nunito,sans-serif"
+              font-size="8.5" font-weight="900" fill="#fff">AYESHA ✨</text>
+        <!-- legs -->
+        <rect x="224" y="148" width="19" height="18" fill="#1a0040" rx="4"/>
+        <rect x="252" y="148" width="19" height="18" fill="#1a0040" rx="4"/>
+        <ellipse cx="233" cy="165" rx="14" ry="5.5" fill="#111"/>
+        <ellipse cx="261" cy="165" rx="14" ry="5.5" fill="#111"/>
+      </g>
+    </svg>
+
+    <div class="p3-title">BEST DOST CLUB 🤝</div>
+    <div class="p3-sub">Ayesha ke saath dosti ka matlab:</div>
+    <div style="margin-top:.8rem;">
+      <span class="chip">🍟 Snacks ka hissa dena</span>
+      <span class="chip">😂 Bina reason ke hansna</span>
+      <span class="chip">🤫 Teacher ke peeche baatein</span>
+      <span class="chip">📸 24/7 cringe selfies</span>
+      <span class="chip">🎭 Bakwaas drama with full support</span>
+      <span class="chip">💯 Hamesha SAB BADHIYA!</span>
+    </div>
+  </div>
+  <div class="sc-hint" onclick="goPage(3)">👇</div>
+</section>
+
+<!-- ════════════════════ PAGE 4 – YOU'RE THE BEST ════════════════════ -->
+<section class="page" id="p4">
+  <div class="content">
+    <!-- TROPHY SVG -->
+    <svg width="220" height="225" viewBox="0 0 220 225" xmlns="http://www.w3.org/2000/svg"
+         class="tr-anim" role="img" aria-label="Gold trophy with spinning stars">
+      <defs>
+        <radialGradient id="tg" cx="35%" cy="30%">
+          <stop offset="0%"   stop-color="#fff4a0"/>
+          <stop offset="60%"  stop-color="#ffe234"/>
+          <stop offset="100%" stop-color="#c8961e"/>
+        </radialGradient>
+      </defs>
+      <!-- spinning star ring OUTER -->
+      <g class="spin-cw">
+        <text x="18"  y="28"  font-size="18" fill="#ffe234" opacity=".7">⭐</text>
+        <text x="178" y="52"  font-size="15" fill="#ff2d78" opacity=".65">✨</text>
+        <text x="8"   y="172" font-size="17" fill="#00c9a7" opacity=".65">⭐</text>
+        <text x="186" y="192" font-size="13" fill="#9b5de5" opacity=".65">✨</text>
+        <text x="96"  y="14"  font-size="15" fill="#ff9a3c" opacity=".65">⭐</text>
+      </g>
+      <!-- spinning star ring INNER -->
+      <g class="spin-ccw">
+        <text x="46"  y="20"  font-size="11" fill="#ffe234" opacity=".55">✦</text>
+        <text x="168" y="112" font-size="13" fill="#ff2d78" opacity=".55">✦</text>
+        <text x="6"   y="112" font-size="11" fill="#00c9a7" opacity=".55">✦</text>
+        <text x="84"  y="212" font-size="13" fill="#9b5de5" opacity=".55">✦</text>
+      </g>
+      <!-- base plate -->
+      <rect x="70" y="190" width="80" height="13" fill="#c8961e" rx="3"/>
+      <!-- stem -->
+      <rect x="83" y="167" width="54" height="25" fill="#e8b824" rx="3"/>
+      <!-- cup body -->
+      <path d="M 48 58 Q 42 138 110 162 Q 178 138 172 58 Z" fill="url(#tg)"/>
+      <!-- cup shine -->
+      <path d="M 65 68 Q 62 118 88 145" stroke="rgba(255,255,255,.45)" stroke-width="6"
+            fill="none" stroke-linecap="round"/>
+      <!-- handles -->
+      <path d="M 48 78 Q 22 104 33 132 Q 44 148 65 137"
+            stroke="#c8961e" stroke-width="9" fill="none"/>
+      <path d="M 172 78 Q 198 104 187 132 Q 176 148 155 137"
+            stroke="#c8961e" stroke-width="9" fill="none"/>
+      <!-- rim -->
+      <ellipse cx="110" cy="60" rx="62" ry="16" fill="#c8961e"/>
+      <ellipse cx="110" cy="60" rx="52" ry="11" fill="url(#tg)"/>
+      <!-- No. 1 text -->
+      <text x="110" y="128" text-anchor="middle" font-family="Bangers,cursive"
+            font-size="38" fill="#fff" stroke="#c8961e" stroke-width="2">No.1</text>
+      <!-- star on cup -->
+      <text x="105" y="100" font-size="22" fill="#c8961e" opacity=".55">★</text>
+    </svg>
+
+    <div class="p4-title">YOU'RE THE <span class="rbw">BEST!</span></div>
+    <div class="p4-sub">Ayesha, sach mein tu sabse BEST hai! 🌟</div>
+    <div class="p4-note">
+      (Yeh certificate official hai — humare paas ek fancy stamp bhi hai 📜✅)<br>
+      Ignore kar sakti hai sab ko, lekin yeh factual hai, proven by science 😂
+    </div>
+  </div>
+  <!-- no scroll hint on last page -->
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
